@@ -1,0 +1,17 @@
+/* Phoenix Studio One · 凤凰女神舞台样式（黑金） */
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07070a;font-family:"Microsoft YaHei UI",sans-serif}
+#room{position:absolute;inset:0;background:url('/static/stage-media/phoenix-hall.png') center center/cover no-repeat}
+#room::after{content:'';position:absolute;inset:0;background:
+  radial-gradient(circle at 52% 58%,rgba(255,214,120,.14),transparent 56%),
+  linear-gradient(180deg,rgba(4,4,6,.42),rgba(4,4,6,0) 26%,rgba(4,4,6,0) 74%,rgba(4,4,6,.5))}
+.brand{position:absolute;top:4.4%;left:3%;padding:.65vw 1.1vw;background:linear-gradient(135deg,rgba(14,12,8,.92),rgba(28,22,12,.92));border:1px solid rgba(217,180,91,.62);border-radius:5px 22px 22px 5px;color:#f7e8c1;box-shadow:0 6px 26px #000000a0,0 0 32px rgba(217,180,91,.12)}
+.brand b{display:block;font-family:"Noto Serif SC","Songti SC",serif;font-size:1.7vw;font-weight:600;letter-spacing:.08em}
+.brand small{display:block;margin-top:5px;font-size:.85vw;color:#d9b45b;letter-spacing:.16em}
+#actor{position:absolute;height:92%;aspect-ratio:1254/1881;bottom:.5%;left:52%;transform:translateX(-50%);transform-origin:50% 100%;will-change:transform;
+  filter:drop-shadow(0 24px 38px rgba(0,0,0,.62)) drop-shadow(0 0 46px rgba(217,180,91,.16))}
+#actor img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform-origin:50% 96%}
+#mouth{opacity:0;transition:opacity .05s linear}
+#caption{position:absolute;left:4.5%;top:38%;width:32%;padding:1vw 1.3vw;background:linear-gradient(180deg,rgba(16,13,8,.94),rgba(10,9,6,.94));border:1px solid rgba(217,180,91,.55);border-radius:20px;color:#f2e3bd;box-shadow:0 10px 36px #00000090,0 0 40px rgba(217,180,91,.10);font-size:1.6vw;line-height:1.65;opacity:0;text-align:left;transition:opacity .25s}
+#caption.on{opacity:1}
+#hud{position:absolute;right:2%;bottom:3%;color:#e8d7ad;font-size:.85vw;background:rgba(8,7,4,.62);border:1px solid rgba(217,180,91,.35);border-radius:10px;padding:.5vw .8vw;opacity:.85}

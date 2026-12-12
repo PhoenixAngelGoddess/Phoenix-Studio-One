@@ -1,0 +1,175 @@
+/* Phoenix Studio One · 黑金凤凰主题
+   在 upstream（大肥鱼 / git源宝，MIT）的 brand.css 基础上叠加，只覆盖视觉，不改结构。 */
+
+:root {
+  --bg: #07070a;
+  --panel: #101014;
+  --ink: #ece0c8;
+  --muted: #9a8d74;
+  --line: #2b2417;
+  --accent: #d9b45b;
+  --nav: #08080b;
+  --soft: #17130c;
+  --danger: #c25b52;
+  --gold-hi: #f4dfa4;
+  --gold-lo: #a9842f;
+}
+
+html { color-scheme: dark; }
+
+body {
+  background:
+    radial-gradient(1200px 700px at 78% -12%, #3a2d1240, transparent 62%),
+    radial-gradient(900px 600px at 4% 108%, #2a1f0c33, transparent 60%),
+    var(--bg);
+  color: var(--ink);
+}
+
+/* 侧栏 */
+nav {
+  background: linear-gradient(180deg, #0c0c10 0%, #07070a 62%, #0a0a0d 100%);
+  border-right: 1px solid #241f14;
+}
+nav .brand {
+  font-size: 15px;
+  line-height: 1.45;
+  letter-spacing: .07em;
+  margin: 2px 8px 30px;
+  background: linear-gradient(96deg, var(--gold-hi) 0%, var(--accent) 46%, #8f6f24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
+}
+nav .brand small { font-size: 9.5px; }
+nav .brand-avatar {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 11px;
+}
+nav .brand-avatar {
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px #d9b45b55, 0 6px 22px #00000080, 0 0 24px #d9b45b26;
+}
+nav .brand small { color: #8d7f5f; letter-spacing: .1em; }
+nav > a[data-tab] { color: #b2a689; }
+nav > a[data-tab]:hover { background: #ffffff08; color: #f4e6c2; }
+nav > a[data-tab].on {
+  background: linear-gradient(90deg, #2a2011, #1a150d);
+  color: var(--gold-hi);
+  box-shadow: inset 3px 0 var(--accent), 0 0 0 1px #d9b45b26;
+}
+nav .bottom { border-top-color: #ffffff12; color: #8d8168; }
+nav .creator-badge b { color: var(--gold-hi); letter-spacing: .06em; }
+nav .creator-badge small { color: #93866a; }
+nav .creator-badge .creator-avatar { background: #0e0d0a; box-shadow: 0 0 0 1px #d9b45b44; }
+nav .creator-badge .creator-avatar img {
+  left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: auto;
+}
+nav .creator-guide { color: #d9b45b; }
+nav .copyright-note { color: #7d735d; }
+
+/* 主区 */
+main > header { border-bottom: 1px solid #241f14; }
+h1 { color: #f2e5c4; letter-spacing: -.01em; }
+header p { color: #93876d; }
+header .status-line > span {
+  background: #12100b;
+  border: 1px solid #2e2718;
+  color: #cbb98f;
+}
+
+.panel {
+  background: linear-gradient(180deg, #121216 0%, #0d0d10 100%);
+  border: 1px solid #2b2417;
+  box-shadow: 0 1px 0 #ffffff06 inset, 0 18px 44px #00000055;
+}
+h2 { color: #ecdbb4; }
+.panel h2 { border-bottom: 1px solid #241f14; }
+.panel h2::before { background: linear-gradient(180deg, var(--gold-hi), var(--gold-lo)); }
+
+.stage-frame {
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px #d9b45b40, 0 24px 60px #00000090, 0 0 60px #d9b45b14;
+}
+.stage-foot { color: #93876d; }
+
+/* 控件 */
+button {
+  background: #19170f;
+  border: 1px solid #3a3221;
+  color: #e9d9b2;
+}
+button:hover { background: #221e13; border-color: #d9b45b66; color: #f6e8c4; }
+button.primary {
+  background: linear-gradient(180deg, #e6c470 0%, #b8902f 100%);
+  border-color: #f0d693;
+  color: #17120a;
+  font-weight: 700;
+  box-shadow: 0 6px 18px #d9b45b33;
+}
+button.primary:hover { background: linear-gradient(180deg, #f2d489, #c69a34); }
+button.danger { border-color: #6b2c26; color: #e6a59d; background: #1a0f0e; }
+
+input:not([type=checkbox]), textarea, select {
+  background: #0c0c0f;
+  border: 1px solid #2e2718;
+  color: #eedfbe;
+}
+input:not([type=checkbox])::placeholder, textarea::placeholder { color: #6d6350; }
+input:not([type=checkbox]):focus, textarea:focus, select:focus {
+  border-color: #d9b45b;
+  box-shadow: 0 0 0 3px #d9b45b1f;
+  outline: none;
+}
+label { color: #9a8d74; }
+.check input { accent-color: #d9b45b; }
+
+.notice {
+  background: linear-gradient(90deg, #1c1710, #14110c);
+  border-left: 3px solid var(--accent);
+  color: #dcc9a2;
+}
+.badge { background: #171410; border: 1px solid #3a3221; color: #dcc48c; }
+.reply { color: #ecd6a9; }
+.feed li { border-color: #221d13; }
+.room-tools { background: #131109; border-color: #2b2417; color: #a2947a; }
+.room-tools button { background: #19170f; color: #e3d2ab; border-color: #3a3221; }
+.room-editor { background: #131118; border-color: #2b2417; }
+.song-command { background: #1b160d; border-color: #d9b45b; color: #dcc48c; }
+.song-command b { color: var(--gold-hi); }
+th { background: #14120c; color: #bdaa80; }
+td { border-color: #221d13; }
+dialog { background: #101013; color: #eadcc0; border: 1px solid #2e2718; }
+#toast { background: #14110b; border: 1px solid #d9b45b66; color: #f2e3bd; }
+code { background: #14110b; color: #e3cd9d; }
+a, .breadcrumb { color: #d9b45b; }
+
+/* 滚动条 */
+* { scrollbar-color: #3a3221 #0a0a0c; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #0a0a0c; }
+::-webkit-scrollbar-thumb { background: #2e2718; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #4a3d22; }
+
+/* 凤凰直播画面（/phoenix）铭牌 */
+.phoenix-plaque {
+  background: linear-gradient(135deg, #0f0d09f2, #1c160cf2);
+  border: 1px solid #d9b45b66;
+  box-shadow: 0 0 0 1px #00000088, 0 10px 40px #000000aa, 0 0 40px #d9b45b1f;
+}
+
+/* 语言选择器（5 语言） */
+.lang-pick { display: block; margin: 0 0 12px; }
+.lang-pick select {
+  width: 100%;
+  background: #0c0c10;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 7px 9px;
+  font-size: 12.5px;
+  outline: none;
+}
+.lang-pick select:hover { border-color: #d9b45b77; }
+.lang-pick select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px #d9b45b22; }

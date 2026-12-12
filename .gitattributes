@@ -1,0 +1,35 @@
+# 统一换行，避免 Windows 提交把脚本改成 CRLF
+* text=auto eol=lf
+
+# 二进制资源（不做文本 diff / 换行转换）
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.webp binary
+*.webm binary
+*.mp4 binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.zip binary
+*.7z binary
+*.exe binary
+*.psd binary
+*.ttf binary
+*.otf binary
+
+# ---------------------------------------------------------------------------
+# Phoenix Studio 素材区：phoenix-assets/
+#
+# 这里放的是凤凰女神立绘、10 套皮肤与舞台资源，版权归 Phoenix Studio 所有，
+# 不随本仓库代码的 MIT 授权开放。使用条款见 ASSETS-LICENSE.md。
+# linguist-vendored 让 GitHub 不把这些素材计入仓库语言统计，也不当作可复用代码。
+# export-ignore 让 `git archive` 打包时默认跳过素材。
+# ---------------------------------------------------------------------------
+phoenix-assets/** binary linguist-vendored
+phoenix-assets/** export-ignore
+
+# 界面内嵌的 Phoenix 品牌图标同属 Phoenix Studio 标识，不随 MIT 授权
+web/phoenix.png binary linguist-vendored
+web/phoenix.ico binary linguist-vendored

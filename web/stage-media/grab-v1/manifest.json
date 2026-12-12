@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "pickup": {
+    "url": "/static/stage-media/grab-v1/pickup.webm",
+    "duration": 1.625
+  },
+  "hold": {
+    "url": "/static/stage-media/grab-v1/hold.webm",
+    "duration": 2.1666666666666665
+  },
+  "land": {
+    "url": "/static/stage-media/grab-v1/land.webm",
+    "duration": 2.4583333333333335
+  },
+  "exits": [
+    0.3333333333333333,
+    0.6666666666666666,
+    1.0,
+    1.3333333333333333,
+    1.6666666666666667,
+    2.0,
+    2.1666666666666665
+  ],
+  "landings": [
+    {
+      "url": "/static/stage-media/grab-v1/land.webm",
+      "duration": 2.4583333333333335
+    },
+    {
+      "url": "/static/stage-media/grab-v1/land-b.webm",
+      "duration": 2.4583333333333335
+    },
+    {
+      "url": "/static/stage-media/grab-v1/land-c.webm",
+      "duration": 4.041666666666667
+    },
+    {
+      "url": "/static/stage-media/grab-v1/land-d.webm",
+      "duration": 3.75
+    },
+    {
+      "url": "/static/stage-media/grab-v1/land-e.webm",
+      "duration": 3.4166666666666665
+    },
+    {
+      "url": "/static/stage-media/grab-v1/land-f.webm",
+      "duration": 2.5416666666666665
+    },
+    {
+      "url": "/static/stage-media/grab-v1/land-g.webm",
+      "duration": 2.5416666666666665
+    }
+  ],
+  "quickLanding": {
+    "url": "/static/stage-media/grab-v1/land-quick.webm",
+    "duration": 2.5416666666666665
+  }
+}

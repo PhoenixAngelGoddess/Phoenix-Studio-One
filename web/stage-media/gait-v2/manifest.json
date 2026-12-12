@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "name": "统一步态 V2",
+  "walks": {
+    "down": {
+      "start": {
+        "url": "/static/stage-media/gait-v2/down-start.webm",
+        "duration": 1.625,
+        "frames": 39,
+        "edge_margin": 19
+      },
+      "loop": {
+        "url": "/static/stage-media/gait-v2/down-loop.webm",
+        "duration": 0.9166666666666666,
+        "frames": 22,
+        "edge_margin": 17
+      },
+      "stop": {
+        "url": "/static/stage-media/gait-v2/down-stop.webm",
+        "duration": 1.375,
+        "frames": 33,
+        "edge_margin": 15
+      },
+      "source_frames": {
+        "start": [
+          6,
+          44
+        ],
+        "loop": [
+          44,
+          65
+        ],
+        "stop": [
+          155,
+          187
+        ]
+      }
+    },
+    "left": {
+      "start": {
+        "url": "/static/stage-media/gait-v2/left-start.webm",
+        "duration": 2.4166666666666665,
+        "frames": 58,
+        "edge_margin": 32
+      },
+      "loop": {
+        "url": "/static/stage-media/gait-v2/left-loop.webm",
+        "duration": 1.625,
+        "frames": 39,
+        "edge_margin": 32
+      },
+      "stop": {
+        "url": "/static/stage-media/gait-v2/left-stop.webm",
+        "duration": 1.9166666666666667,
+        "frames": 46,
+        "edge_margin": 33
+      },
+      "source_frames": {
+        "start": [
+          6,
+          63
+        ],
+        "loop": [
+          63,
+          101
+        ],
+        "stop": [
+          142,
+          187
+        ]
+      }
+    },
+    "up": {
+      "start": {
+        "url": "/static/stage-media/gait-v2/up-start.webm",
+        "duration": 1.75,
+        "frames": 42,
+        "edge_margin": 29
+      },
+      "loop": {
+        "url": "/static/stage-media/gait-v2/up-loop.webm",
+        "duration": 1.75,
+        "frames": 42,
+        "edge_margin": 28
+      },
+      "stop": {
+        "url": "/static/stage-media/gait-v2/up-stop.webm",
+        "duration": 1.0,
+        "frames": 24,
+        "edge_margin": 31
+      },
+      "source_frames": {
+        "start": [
+          6,
+          47
+        ],
+        "loop": [
+          47,
+          88
+        ],
+        "stop": [
+          164,
+          187
+        ]
+      }
+    },
+    "right": {
+      "start": {
+        "url": "/static/stage-media/gait-v2/right-start.webm",
+        "duration": 1.875,
+        "frames": 45,
+        "edge_margin": 33
+      },
+      "loop": {
+        "url": "/static/stage-media/gait-v2/right-loop.webm",
+        "duration": 1.2083333333333333,
+        "frames": 29,
+        "edge_margin": 36
+      },
+      "stop": {
+        "url": "/static/stage-media/gait-v2/right-stop.webm",
+        "duration": 1.4166666666666667,
+        "frames": 34,
+        "edge_margin": 35
+      },
+      "source_frames": {
+        "start": [
+          6,
+          50
+        ],
+        "loop": [
+          50,
+          78
+        ],
+        "stop": [
+          154,
+          187
+        ]
+      }
+    }
+  },
+  "turns": {
+    "down-left": {
+      "url": "/static/stage-media/gait-v2/turn-down-left.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 34,
+      "rate": 1.5,
+      "source": "repair-down-left.mp4",
+      "reversed_offline": false
+    },
+    "left-down": {
+      "url": "/static/stage-media/gait-v2/turn-left-down.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 34,
+      "rate": 1.5,
+      "source": "repair-down-left.mp4",
+      "reversed_offline": true
+    },
+    "left-up": {
+      "url": "/static/stage-media/gait-v2/turn-left-up.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 9,
+      "rate": 1.5,
+      "source": "repair-left-up.mp4",
+      "reversed_offline": false
+    },
+    "up-left": {
+      "url": "/static/stage-media/gait-v2/turn-up-left.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 34,
+      "rate": 1.5,
+      "source": "repair-up-left.mp4",
+      "reversed_offline": false
+    },
+    "up-right": {
+      "url": "/static/stage-media/gait-v2/turn-up-right.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 28,
+      "rate": 1.5,
+      "source": "repair-up-right.mp4",
+      "reversed_offline": false
+    },
+    "right-up": {
+      "url": "/static/stage-media/gait-v2/turn-right-up.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 34,
+      "rate": 1.5,
+      "source": "repair-right-up.mp4",
+      "reversed_offline": false
+    },
+    "down-right": {
+      "url": "/static/stage-media/gait-v2/turn-down-right.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 15,
+      "rate": 1.5,
+      "source": "turn-down-right.mp4",
+      "reversed_offline": false
+    },
+    "right-down": {
+      "url": "/static/stage-media/gait-v2/turn-right-down.webm",
+      "duration": 3.6666666666666665,
+      "frames": 88,
+      "edge_margin": 15,
+      "rate": 1.5,
+      "source": "turn-down-right.mp4",
+      "reversed_offline": true
+    }
+  },
+  "fps": 24,
+  "review_status": "accepted_local_stage_test"
+}

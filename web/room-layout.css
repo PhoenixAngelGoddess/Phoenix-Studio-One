@@ -1,0 +1,46 @@
+[data-room-widget]{z-index:12;transform-origin:0 0;max-width:94vw;overflow-wrap:anywhere;user-select:none;pointer-events:none}
+[data-room-widget][hidden]{display:none!important}
+.room-card{position:absolute;color:#183e59;background:#f5fbfff0;border:1px solid #e3f3ff;border-radius:1.1vw;padding:.9vw 1.1vw;box-shadow:0 .3vw 1.5vw #0d365522;font-size:1.2vw;line-height:1.45}
+[data-room-widget][data-theme=pearl]{background:#f5fbfff0!important;color:#183e59!important;border-color:#e3f3ff!important}
+[data-room-widget][data-theme=ocean]{background:#103e55ed!important;color:#edfaff!important;border-color:#8dbbc64d!important}
+[data-room-widget][data-theme=sand]{background:#fff2dcec!important;color:#684c30!important;border-color:#e8d3aa!important}
+[data-room-widget][data-theme=ocean] small{color:#b5d9e9}
+[data-room-widget][data-theme=sand] small{color:#90744c}
+#roomMusic{width:30%;display:flex;gap:1vw;align-items:center;border-radius:2vw .8vw .8vw 2vw}
+.room-disc{width:3.6vw;height:3.6vw;flex-shrink:0;border-radius:50%;border:1vw solid #1b536a;background:#e4bf76;box-shadow:inset 0 0 0 .18vw #f7edcd,0 0 0 .2vw #b7dae5}
+#roomMusic.playing .room-disc{animation:discSpin 9s linear infinite}
+.room-song{min-width:0;flex:1}.room-song b{display:block;font-size:1.6vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.room-song small{display:block;color:#55788e;font-size:1.05vw;margin-top:.2vw}
+.room-progress{height:.25vw;min-height:2px;background:#6799aa38;margin-top:.55vw;border-radius:9px;overflow:hidden}.room-progress i{display:block;height:100%;width:0;background:#39a5ad}
+#roomRequest{width:30%;font-size:1.35vw;border-radius:2vw;padding:.65vw 1.1vw}#roomRequest b{color:inherit}
+#roomClock{font-variant-numeric:tabular-nums;font-size:2vw;padding:.4vw 1vw;border-radius:1vw;letter-spacing:.08em}
+#roomNote{max-width:28%;width:max-content;font-family:'KaiTi','STKaiti',serif;font-size:1.7vw;border-radius:0 1.4vw 1.4vw 1.4vw;white-space:pre-line}
+#roomStars,#roomBubbles{position:absolute;width:10%;height:auto;background:none!important;border:0;padding:0;box-shadow:none}
+.room-svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 .2vw .2vw #12334f20)}
+body.room-editing [data-room-widget]{cursor:grab;outline:1px dashed #47cbd3;outline-offset:3px;opacity:1!important;pointer-events:auto}
+body.room-editing [data-room-widget]:focus-visible,body.room-editing [data-room-widget].selected{outline:2px solid #ffe2a1}
+body.room-editing #comment:not(.on):after{content:'观众弹幕显示在这里';font-size:1.2vw}
+body.room-editing #caption:not(.on):after{content:'大肥鱼的回复气泡';font-size:1.3vw}
+body.room-preview #actor{cursor:grab;touch-action:none;user-select:none}body.room-preview #actor:focus-visible{outline:2px dashed #e9d39a;outline-offset:-5vw}
+.room-dragging,.room-dragging *{cursor:grabbing!important;user-select:none!important}
+[data-room-widget]{touch-action:none}#roomSaveState{position:fixed;right:12px;bottom:12px;z-index:100;background:#123e55eb;color:white;border-radius:9px;padding:8px 12px;font-size:12px;pointer-events:none;opacity:0}#roomSaveState.on{opacity:1}
+@keyframes discSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#roomMusic.playing .room-disc{animation:none}}
+@media(max-aspect-ratio:1/1){#roomMusic{width:42%}.room-disc{width:6vw;height:6vw;border-width:1.7vw}.room-song b{font-size:2.2vw}.room-song small{font-size:1.6vw}.room-card{font-size:2vw;padding:1.5vw}#roomRequest{width:43%;font-size:1.9vw}#roomClock{font-size:3vw}#roomNote{font-size:2.8vw;max-width:40%}}
+
+/* Lift all media together, around the crown. Roaming still owns the actor root. */
+#actor video,#actor #poseBlend,#actor #petDizzy{transform:translateY(var(--pet-lift,0px)) rotate(var(--pet-angle,0deg)) scaleY(var(--pet-stretch,1));transform-origin:50% 24%;will-change:transform}
+#actor.pet-held{cursor:grabbing;z-index:13}
+#actor.pet-held::after{content:'被抓住啦';position:absolute;left:50%;top:7%;transform:translate(-50%,-100%);padding:.35em .8em;border-radius:2em;background:#fff6e4e8;color:#6b5734;font-size:clamp(10px,1.1vw,18px);white-space:nowrap;pointer-events:none;box-shadow:0 3px 12px #16385b15}
+
+#actor.pet-pose{z-index:13}
+#actor.pet-pose video:not([data-grab-pose]),#actor.pet-pose #poseBlend{opacity:0!important}
+#actor video[data-grab-pose]{opacity:0}
+#actor.pet-pose video.grab-visible{opacity:1}
+#petDizzy{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;z-index:6}
+#actor.pet-dizzy-render video,#actor.pet-dizzy-render #poseBlend{opacity:0!important}
+#actor.pet-dizzy-render #petDizzy{opacity:1}
+#actor.pet-dizzy::after{content:attr(data-pet-message);position:absolute;z-index:9;left:50%;top:7%;transform:translate(-50%,-100%);padding:.35em .8em;border-radius:2em;background:#fff6e4f5;color:#6b5734;font-size:clamp(10px,1.1vw,18px);white-space:nowrap;pointer-events:none;box-shadow:0 3px 12px #16385b15}
+.pet-dizzy-stars{display:none;position:absolute;z-index:8;left:35%;top:13%;width:30%;height:9%;pointer-events:none;color:#ffe98b;text-shadow:0 1px 3px #836332;font-size:clamp(14px,1.6vw,26px)}
+.pet-dizzy .pet-dizzy-stars{display:block}.pet-dizzy-stars i{position:absolute;left:45%;top:0;font-style:normal;animation:petStarOrbit 1.3s linear infinite}.pet-dizzy-stars i:nth-child(2){animation-delay:-.43s}.pet-dizzy-stars i:nth-child(3){animation-delay:-.86s}
+@keyframes petStarOrbit{0%{transform:translate(-30px,0) scale(.8)}25%{transform:translate(0,-6px) scale(.7)}50%{transform:translate(30px,0) scale(.8)}75%{transform:translate(0,6px) scale(1.1)}100%{transform:translate(-30px,0) scale(.8)}}
+@media(prefers-reduced-motion:reduce){.pet-dizzy-stars i{animation:none}.pet-dizzy-stars i:nth-child(2){left:15%}.pet-dizzy-stars i:nth-child(3){left:75%}}

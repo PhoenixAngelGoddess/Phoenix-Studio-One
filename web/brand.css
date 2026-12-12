@@ -1,0 +1,55 @@
+/* 大肥鱼 / git源宝 · 海底工作室。Interface design © 2026 git源宝. */
+:root{--bg:#eef2f5;--panel:#fff;--ink:#1a3044;--muted:#687e90;--line:#dce5ed;--accent:#2363a5;--nav:#142a40;--soft:#edf4fc;--danger:#b64f4b}
+body{font-family:"Microsoft YaHei UI","PingFang SC",sans-serif;letter-spacing:.015em;background:var(--bg)}
+.shell{grid-template-columns:204px minmax(0,1fr)}
+nav{padding:28px 17px 19px;background:#152b42;border-right:1px solid #233b50;gap:8px}
+nav .brand{margin:2px 10px 37px;font-size:25px;letter-spacing:.08em;font-weight:800}
+nav .brand-avatar{width:50px;height:50px;border-radius:16px;display:block;margin-bottom:13px;box-shadow:0 0 0 1px #ffffff20}
+nav .brand small{color:#9bb2c6;font-size:11px;letter-spacing:.05em;margin-top:6px}
+nav>a[data-tab]{position:relative;padding:12px 17px;font-size:14px;color:#b9cbdb;border-radius:9px;transition:background .15s,color .15s}
+nav>a[data-tab]:hover{background:#ffffff0b;color:white}
+nav>a[data-tab].on{background:#284764;color:#fff;font-weight:600;box-shadow:inset 3px 0 #f2cd68}
+nav .bottom{padding:15px 8px 0;border-top:1px solid #ffffff14;color:#a0b7cb;font-size:10px}
+nav .creator-badge{background:transparent;border:0;display:flex;align-items:center;gap:9px;padding:8px 0;margin:0;color:#fff}
+nav .creator-badge .creator-avatar{display:block;position:relative;flex:0 0 44px;width:44px;height:44px;overflow:hidden;border-radius:50%;background:#1b4668}
+nav .creator-badge .creator-avatar img{position:absolute;left:-10.27px;top:-16.5px;width:61.6px;height:65.27px;max-width:none;object-fit:fill;image-rendering:pixelated;border-radius:0;background:transparent}
+nav .creator-badge b{font-size:14px;letter-spacing:.03em;color:#fff}
+nav .creator-badge small{display:block;color:#adc0d0;font-size:10px;margin-top:2px;white-space:nowrap}
+nav .creator-guide{display:block;padding:9px 0;color:#f0cf7d;font-size:12px}
+nav .copyright-note{display:block;font-size:9px;line-height:1.7;color:#94adbf;margin-top:11px;letter-spacing:0}
+main{padding:30px 34px 40px;max-width:1920px}
+main>header{min-height:74px;align-items:center;margin-bottom:26px;border-bottom:1px solid #d6e0e9;padding-bottom:23px}
+h1{font:750 27px/1.35 "Microsoft YaHei UI","PingFang SC",sans-serif;letter-spacing:-.04em;color:#183754}
+header p{margin-top:7px;font-size:12px;color:#708595}
+header .status-line{justify-content:flex-end;gap:7px;max-width:52%}
+header .status-line>span{background:#fff;padding:5px 9px;border:1px solid #dce5ed;border-radius:6px;font-size:10px}
+.page-grid{gap:26px;grid-template-columns:minmax(0,1fr) minmax(280px,322px)}
+.stage-frame{border-radius:15px;box-shadow:0 12px 32px #1c3c5815,0 0 0 1px #fff;isolation:isolate}
+.stage-foot{margin:14px 0 17px;letter-spacing:0}
+.panel{border-radius:12px;border-color:#e0e7ed;box-shadow:0 2px 3px #16395203;padding:23px}
+h2{font-size:16px;font-weight:750;color:#1a3b56;margin-bottom:18px}
+.panel h2{padding-bottom:12px;border-bottom:1px solid #edf1f5}
+.panel h2::before{content:"";display:inline-block;width:5px;height:14px;background:#efca71;border-radius:2px;margin-right:9px;vertical-align:-2px}
+button{border-radius:8px;padding:10px 15px;font-weight:500;transition:background .15s,box-shadow .15s}
+button.primary{background:#255f98;border-color:#255f98;box-shadow:0 3px 7px #1e5b9414}
+button.primary:hover{background:#184e83}
+button:hover{border-color:#b4c8db}
+button:active{box-shadow:inset 0 2px 4px #12334a14}
+input:not([type=checkbox]),textarea,select{background:#f8fafc;border-color:#dce5ed;border-radius:8px;padding:11px 12px;font-size:13px}
+input:not([type=checkbox]):focus,textarea:focus,select:focus{border-color:#659ac7;box-shadow:0 0 0 3px #2d77b80c}
+label{color:#667e92;font-size:12px}.notice{background:#eef5fd;border-left-color:#4b88bf;border-radius:0 8px 8px 0}
+.room-tools{padding:12px 15px;background:#e6edf4;border:1px solid #d6e1eb;border-radius:10px;color:#5e788f}
+.room-tools button{background:#fff;color:#1c507b;border-color:#c6d7e5;font-size:12px}
+.room-editor{background:#e7eff7;border-color:#cadbe9}
+.room-editor-head h2{font-family:inherit;font-size:18px;font-weight:700}
+.flat{padding-top:22px}.feed li{padding:13px 0}.feed small{font-size:10px;letter-spacing:.03em}
+.song-command{background:#f6f1e5;border-color:#d6af50;color:#6f613c;border-radius:0 7px 7px 0}.song-command b{color:#665129}
+.breadcrumb{font-weight:600;text-decoration:none}.breadcrumb:hover{text-decoration:underline}
+.reply{font-size:16px;color:#244b6c}.badge{background:#edf4fb;border:1px solid #dce8f4;border-radius:5px}
+dialog{border:1px solid #dce5ed;border-radius:17px;box-shadow:0 30px 100px #112d4850}
+th{background:#f5f8fb;color:#5c768b;font-weight:600}td{padding-top:17px;padding-bottom:17px}
+.section-head{align-items:center}#toast{background:#173b5b;border:1px solid #ffffff28;border-radius:10px}
+@media(min-width:1700px){.page-grid{grid-template-columns:minmax(0,1fr) 350px}main{padding:36px 42px}}
+@media(max-width:1150px){.shell{grid-template-columns:184px minmax(0,1fr)}.page-grid{grid-template-columns:1fr}main{padding:25px}header .status-line{max-width:48%}}
+@media(max-width:700px){.shell{display:block}nav{padding:10px;gap:3px;border:0}nav .brand{font-size:17px;margin:0 7px 0 0;display:flex;align-items:center;gap:7px}nav .brand-avatar{display:inline-block;width:30px;height:30px;margin:0;border-radius:8px}nav>a[data-tab]{padding:9px 8px;font-size:11px}nav .bottom{display:none}main{padding:19px 14px}main>header{display:block;min-height:0;margin-bottom:19px;padding-bottom:16px}header .status-line{max-width:none;justify-content:flex-start;margin-top:13px}h1{font-size:24px}.panel{padding:18px}.room-tools{flex-wrap:wrap}.room-tools small{display:none}}
+@media(prefers-reduced-motion:reduce){button,nav>a[data-tab]{transition:none}}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoenix Studio One · 直播画面</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#08080a;font-family:"Microsoft YaHei UI",sans-serif}
+#room{position:absolute;inset:0;background:url('/static/stage-media/undersea-room.png') center center/cover no-repeat}
+.brand{position:absolute;top:4.6%;left:3%;padding:.65vw 1.1vw;background:rgba(246,250,255,.9);border:1px solid rgba(255,255,255,.8);border-radius:5px 22px 22px 5px;color:#16385b;box-shadow:0 3px 18px #12334f15}
+.brand b{display:block;font-family:"Noto Serif SC","Songti SC","SimSun",serif;font-size:1.8vw;font-weight:600;letter-spacing:.06em}
+.brand small{display:block;margin-top:5px;font-size:.9vw;color:#547790;letter-spacing:.1em}
+#actor{position:absolute;height:var(--actor-height,92%);aspect-ratio:1/1;bottom:.5%;left:54%;transform:translateX(-50%);transform-origin:50% 94%;will-change:transform}
+#actor video{position:absolute;width:100%;height:100%;object-fit:contain;opacity:0;pointer-events:none}#actor video.active{opacity:1}#poseBlend{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;z-index:5}
+#floorShadow{position:absolute;left:54%;bottom:5.4%;width:22%;height:3.1%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse,#152f6740,transparent 70%)}
+#caption{position:absolute;left:4.5%;top:39%;width:30%;padding:1vw 1.3vw;background:#f7fbfff5;border:1px solid #c5d8e9;border-radius:22px;color:#173c63;box-shadow:0 5px 28px #13396225;font-size:1.7vw;line-height:1.6;opacity:0;text-align:left}
+#caption.on{opacity:1}#problem{position:absolute;inset:auto 20px 20px;color:#fff;background:#173455e8;padding:14px;display:none;font-size:16px}
+#comment{position:absolute;left:4.5%;top:23%;width:30%;background:#16385be8;color:#f2f7ff;padding:.8vw 1.1vw;border-radius:16px;font-size:1.35vw;line-height:1.6;opacity:0;overflow-wrap:anywhere}#comment.on{opacity:1}#comment small{display:block;color:#b7d9ef;font-size:.72em;margin-bottom:3px}#commentText{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#actor.off{visibility:hidden}body.clean .brand{display:none}
+@media(max-aspect-ratio:1/1){.brand{top:3%;left:6%;padding:12px 18px}.brand b{font-size:4.5vw}.brand small{font-size:2.5vw}#actor{height:min(var(--actor-height,76%),101.33vw);bottom:9%;left:50%}#floorShadow{bottom:13%;width:48%}#caption{top:auto;bottom:4%;left:50%;transform:translateX(-50%);max-width:90%;width:max-content;font-size:3.8vw;padding:12px 20px;text-align:center}}
+@media(max-aspect-ratio:1/1){#comment{top:11%;left:6%;width:88%;padding:8px 14px;font-size:3vw}#commentText{-webkit-line-clamp:2}}
+#actor.fullscreen{left:50%!important;bottom:0!important;width:100%;height:100%!important;aspect-ratio:auto}
+#actor.gait-pack{aspect-ratio:4/3}
+@media(max-aspect-ratio:1/1){#actor.gait-pack{height:min(var(--actor-height,76%),72vw)}}
+</style>
+<link rel="stylesheet" href="/static/room-layout.css?v=0.7.2"><link rel="stylesheet" href="/static/phoenix-theme.css?v=1.1.0">
+<link rel="icon" href="/static/phoenix.ico" type="image/x-icon"></head>
+<body><div id="room"></div><div class="brand"><b id="title">凤凰神殿</b><small>凤凰女神 · AI 虚拟主播</small></div>
+<div id="floorShadow"></div><div id="actor"><video id="idleVideo" class="active" src="/static/stage-media/idle.webm" muted loop playsinline preload="auto" autoplay></video><video id="talkVideo" src="/static/stage-media/talk.webm" muted loop playsinline preload="auto"></video></div>
+<div id="comment"><small id="commentSource"></small><div id="commentText"></div></div><div id="caption" aria-live="polite"></div><div id="problem"></div><script src="/static/locomotion.js?v=0.7.2"></script><script src="/static/transitions.js?v=0.7.2"></script><script src="/static/gait-player.js?v=0.7.2"></script><script src="/static/grab-player.js?v=0.7.2"></script><script src="/static/pet-drag.js?v=0.7.2"></script><script src="/static/pet-dizzy.js?v=0.7.2"></script><script src="/static/room-layout.js?v=0.7.2"></script><script src="/static/stage.js?v=0.7.2"></script></body>
+</html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoenix Studio One · 使用指南</title>
+<link rel="icon" href="/static/phoenix.ico" type="image/x-icon">
+<style>
+:root{color-scheme:dark;--gold:#d9b45b;--gold-hi:#f4dfa4;--ink:#ece0c8;--muted:#9a8d74;--line:#2b2417;--panel:#101014}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1000px 600px at 80% -10%,#3a2d1240,transparent 60%),#07070a;color:var(--ink);font:16px/1.85 "Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+main{max-width:1000px;margin:auto;padding:48px 26px 72px}
+header{border-bottom:1px solid var(--line);padding-bottom:28px;display:flex;align-items:center;gap:22px}
+header img{width:92px;height:92px;border-radius:20px;box-shadow:0 0 0 1px #d9b45b55,0 12px 36px #00000090}
+h1{font-size:34px;line-height:1.3;margin:0 0 6px;background:linear-gradient(96deg,var(--gold-hi),var(--gold) 55%,#8f6f24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:13px;color:var(--gold);letter-spacing:.12em}
+.lead{font-size:18px;color:#c8b894;margin:14px 0 0}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+section{background:linear-gradient(180deg,#121216,#0d0d10);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 18px 44px #00000055}
+.wide{grid-column:1/-1}
+h2{font-size:21px;margin:0 0 12px;color:#ecdbb4}
+h2::before{content:"";display:inline-block;width:5px;height:15px;background:linear-gradient(180deg,var(--gold-hi),#8f6f24);border-radius:2px;margin-right:10px;vertical-align:-2px}
+p{margin:9px 0}ol,ul{margin:10px 0 0;padding-left:22px}li{margin:6px 0}
+.step{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.14em}
+.note{border-left:3px solid var(--gold);background:linear-gradient(90deg,#1c1710,#14110c);padding:14px 18px;margin:22px 0;border-radius:0 10px 10px 0;color:#dcc9a2}
+a{color:var(--gold)}code{background:#14110b;color:#e3cd9d;padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}
+kbd{background:#1b1a17;border:1px solid #3a3221;border-bottom-width:2px;border-radius:6px;padding:1px 7px;font-size:13px;color:#f0e2bd}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid #221d13}
+th{color:#bdaa80;font-weight:600}
+footer{margin-top:28px;color:#7d735d;font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:680px){.cards{grid-template-columns:1fr}h1{font-size:26px}header img{width:64px}main{padding:26px 16px}}
+</style></head>
+<body><main><div style="position:fixed;top:18px;right:22px;z-index:9"><select id="langSel" style="background:#101014;color:#ece0c8;border:1px solid #2b2417;border-radius:8px;padding:6px 10px;font-size:13px"></select></div>
+<header><img src="phoenix.png" alt="Phoenix Studio One 凤徽"><div>
+  <div class="tag">PHOENIX STUDIO · WINDOWS x64 · v1.1.0</div>
+  <h1>Phoenix Studio One</h1>
+  <p class="lead">凤凰女神住在凤凰神殿，先陪她聊两句，再带她去直播。</p>
+</div></header>
+
+<div class="note">解压后双击「启动-Phoenix Studio One.cmd」。首次启动稍等几秒，使用期间保留控制台窗口；浏览器没自动打开时访问 <a href="http://127.0.0.1:8787/">本机工作台</a>（默认端口 8787）。</div>
+
+<div class="cards">
+<section><div class="step">01 · 本地大脑</div><h2>先让模型跑在本机</h2>
+<p>默认地址是本机 Ollama：<code>http://127.0.0.1:11434/v1</code>，模型 <code>qwen2.5:7b-instruct</code>。</p>
+<ol><li>安装 Ollama，命令行跑 <code>ollama pull qwen2.5:7b-instruct</code>。</li><li>打开工作台「连接与回复 → 回复模型」，服务商选「本地 Ollama（推荐）」，点「测试模型回复」。</li></ol>
+<p>用 LM Studio 就把地址换成 <code>http://127.0.0.1:1234/v1</code>。本机模型不需要填 Key。</p>
+<p>如果本机跑不动，可以填一个云端地址到「云端兜底」：只有本机连不上才会用到它，不经过公共中转。</p></section>
+
+<section><div class="step">02 · 她的声音</div><h2>本机离线发声</h2>
+<p>语音页「发声方式」默认是<b>本机离线语音（Windows 自带 SAPI）</b>，不用配 Key、断网也能说话，适合先跑通整条链路。</p>
+<p>想更好听：切到「本地 Piper 模型」，把 <code>piper.exe</code> 与 <code>.onnx</code> 音色放进程序目录的 <code>piper\</code>；或切到「云端语音 API」填自己的服务商。</p>
+<p>发声时机、语速、音量都可以在语音页试听后再保存。</p></section>
+
+<section><div class="step">03 · 换装与表情</div><h2>10 套凤凰女神</h2>
+<p>舞台上按 <kbd>1</kbd>–<kbd>9</kbd>、<kbd>0</kbd>（第 10 套）实时换皮肤，01 黑金礼服是主形象。</p>
+<p>表情随回复情绪切换：开心→微笑、惊讶→惊讶、自信→自信；不说话时自动眨眼。</p>
+<p>皮肤图放在 <code>phoenix-assets\</code>，每套一个文件夹（透明底 + 四张表情），换成自己的立绘只要保持文件名与 <code>character.json</code> 对应。</p></section>
+
+<section><div class="step">04 · 上台</div><h2>OBS 与直播间</h2>
+<p>OBS 里加「浏览器源」，地址 <code>http://127.0.0.1:8787/phoenix</code>，宽高 1920×1080。</p>
+<p>工作台「连接直播间」填抖音或 B 站直播间号，连上后真实弹幕会出现在左侧，回复同时上屏与出声。</p>
+<p>先用「虚拟直播间测试」预演，不发真实弹幕、不打扰观众。</p></section>
+
+<section><div class="step">05 · 语音对话</div><h2>让她听见你</h2>
+<p>本机语音识别默认关闭（可选依赖）。需要时安装：<code>pip install faster-whisper</code>。</p>
+<p>首次识别会下载 small 模型（约 75MB）到本机缓存，之后完全离线；音频不出这台电脑。</p></section>
+
+<section class="wide"><div class="step">06 · 出现问题</div><h2>常见情况</h2>
+<table>
+<tr><th>现象</th><th>处理</th></tr>
+<tr><td>浏览器打不开 8787</td><td>确认程序还在运行；端口被占时改 <code>config.json</code> 里的 <code>web_port</code>。</td></tr>
+<tr><td>模型提示「无法连接」</td><td>Ollama 没启动或模型名不对，先在本机访问 <code>http://127.0.0.1:11434/v1/models</code> 验证。</td></tr>
+<tr><td>没有声音</td><td>语音页确认发声方式；系统没装中文语音包时，在 Windows 设置 → 时间和语言 → 语音 里添加。</td></tr>
+<tr><td>舞台上人物偏了</td><td>工作台「布置直播间」里拖动，或调角色位置/大小后保存。</td></tr>
+</table></section>
+<section class="wide"><div class="step">07 · 关于</div><h2>授权与分发</h2>
+<p><b>永久免费，个人使用。</b></p>
+<p>内置多平台直播弹幕预留接口，提供简体中文、繁體中文、English、日本語、한국어 五种语言的安装包与便携包。</p>
+<p>仅将项目实际用到、协议要求公开的代码进行开源。Copyright (c) 2026 Phoenix Studio</p></section>
+</div>
+
+<footer>Phoenix Studio One · © 2026 Phoenix Studio。基于大肥鱼直播室 v0.7.2（MIT · © 2026 git源宝）二次开发，原版权与第三方许可随程序分发。</footer>
+</main><script src="/static/i18n/build-lang.js"></script><script src="/static/i18n/zh-TW.js"></script><script src="/static/i18n/en.js"></script><script src="/static/i18n/ja.js"></script><script src="/static/i18n/ko.js"></script><script src="/static/i18n/extra.zh-TW.js"></script><script src="/static/i18n/extra.en.js"></script><script src="/static/i18n/extra.ja.js"></script><script src="/static/i18n/extra.ko.js"></script><script src="/static/i18n.js"></script></body></html>
