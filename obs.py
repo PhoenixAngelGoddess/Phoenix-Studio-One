@@ -143,7 +143,7 @@ class ObsController:
         video = self.client.get_video_settings()
         width = int(getattr(video, "base_width", 1920))
         height = int(getattr(video, "base_height", 1080))
-        name = "WhaleTalk 海底小客厅"
+        name = "凤凰女神 · Phoenix Studio"
         settings = {"url": url, "width": width, "height": height, "fps": 30,
                     "shutdown": False, "restart_when_active": False, "reroute_audio": False}
         inputs = self._items(self.client.get_input_list(), "inputs")
